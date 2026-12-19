@@ -790,6 +790,7 @@ premium services
 - [123Movies](https://123movies.website/) Basic streaming site layout, HD server with additional hosts. Previously HDFlix.
 - [Yes! Movies](https://ww2.yesmovies.ag/) Basic streaming site layout, HD server with additional hosts
 - [Watchroo](https://watchroo.com) Unique design, HD server with additional hosts, built-in forum, watchlists and SSO login.
+- [Screenery](https://screenery.cc) Movie catalogue with five third-party server options and fallback, no signup. Screenery ads are off; embedded players may show ads or popups.
 
 
 #### Big Media Libraries
